@@ -124,7 +124,7 @@ I enjoy solving practical problems, continuously improving my skills, and learni
 
 ## 🌐 Connect With Me
 <p>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/dev-golamrabbi-222005-mern">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/abdullah-dev">
@@ -141,14 +141,14 @@ I enjoy solving practical problems, continuously improving my skills, and learni
     <td align="left">
 
 <p>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=abdullah222005&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=dev-golamrabbi-222005-mern&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" height="170" />
 </p>
 
   </td>
   <td align="right">
 
 <p>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abdullah222005&layout=compact&theme=tokyonight" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dev-golamrabbi-222005-mern&layout=compact&theme=tokyonight" alt="Top Languages" height="170" />
 </p>
 
   </td>
